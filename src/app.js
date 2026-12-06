@@ -13,6 +13,25 @@ document.addEventListener('DOMContentLoaded', function () {
   var resultContainer = document.getElementById('result-container');
   var resultTrackingNum = document.getElementById('result-tracking-num');
   var resultStatusBadge = document.getElementById('result-status-badge');
+  var loadingIndicator = document.getElementById('loading-indicator');
+  var trackButton = document.getElementById('track-btn');
+
+  var TRACKING_FORMAT = /^PKG-\d{4}$/i;
+  var lookupInProgress = false;
+
+  /**
+   * Enables or disables the form controls and toggles the loading message.
+   * @param {boolean} isLoading
+   */
+  function setLoading(isLoading) {
+    trackingInput.disabled = isLoading;
+    trackButton.disabled = isLoading;
+    if (isLoading) {
+      loadingIndicator.classList.remove('hidden');
+    } else {
+      loadingIndicator.classList.add('hidden');
+    }
+  }
 
   /**
    * Clears all feedback panels and resets state.
@@ -78,6 +97,10 @@ document.addEventListener('DOMContentLoaded', function () {
   function handleFormSubmit(event) {
     event.preventDefault();
 
+    if (lookupInProgress) {
+      return;
+    }
+
     var rawValue = trackingInput.value;
     var trimmed = rawValue ? rawValue.trim() : '';
 
@@ -87,18 +110,38 @@ document.addEventListener('DOMContentLoaded', function () {
       return;
     }
 
+    if (!TRACKING_FORMAT.test(trimmed)) {
+      showError('Tracking number format must be PKG-1234.');
+      trackingInput.focus();
+      return;
+    }
+
     if (typeof window.TrackerService === 'undefined' || typeof window.TrackerService.getPackageStatus !== 'function') {
       showError('Tracking service unavailable. Please reload the page.');
       return;
     }
 
-    var result = window.TrackerService.getPackageStatus(trimmed);
+    lookupInProgress = true;
+    clearFeedback();
+    setLoading(true);
 
-    if (result.success && result.data) {
-      showResult(result.data);
-    } else {
-      showError(result.error || 'Package not found. Please check the tracking number.');
-    }
+    new Promise(function (resolve) {
+      resolve(window.TrackerService.getPackageStatus(trimmed));
+    })
+      .then(function (result) {
+        if (result && result.success && result.data) {
+          showResult(result.data);
+        } else {
+          showError((result && result.error) || 'Package not found. Please check the tracking number.');
+        }
+      })
+      .catch(function () {
+        showError('Tracking service unavailable. Please reload the page.');
+      })
+      .then(function () {
+        lookupInProgress = false;
+        setLoading(false);
+      });
   }
 
   if (form) {
