@@ -152,6 +152,24 @@ body {
   display: none !important;
 }
 
+.loading-indicator {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.input-wrapper input:disabled {
+  background-color: var(--bg-color);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.btn-primary:disabled {
+  background-color: var(--text-muted);
+  cursor: not-allowed;
+  transform: none;
+}
+
 .alert-box {
   display: flex;
   align-items: center;

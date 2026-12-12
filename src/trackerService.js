@@ -22,14 +22,26 @@
     'PKG-1004': { trackingNumber: 'PKG-1004', status: 'Delivered' }
   };
 
+  var TRACKING_FORMAT = /^PKG-\d{4}$/i;
+  var DEFAULT_MOCK_LATENCY_MS = 300;
+  var mockLatencyMs = DEFAULT_MOCK_LATENCY_MS;
+
   /**
-   * Retrieves delivery status for a given tracking number.
+   * Sets the simulated lookup delay in milliseconds (use 0 in tests).
+   * @param {number} ms
+   */
+  function setMockLatency(ms) {
+    mockLatencyMs = ms;
+  }
+
+  /**
+   * Builds the lookup result synchronously.
    * Normalizes input by trimming whitespace and converting to uppercase.
    *
-   * @param {string} trackingNumber - The tracking number to lookup.
+   * @param {*} trackingNumber - The tracking number to lookup.
    * @returns {{ success: boolean, data?: { trackingNumber: string, status: string }, error?: string }}
    */
-  function getPackageStatus(trackingNumber) {
+  function lookup(trackingNumber) {
     if (typeof trackingNumber !== 'string') {
       return {
         success: false,
@@ -37,16 +49,23 @@
       };
     }
 
-    var normalizedKey = trackingNumber.trim().toUpperCase();
+    var trimmed = trackingNumber.trim();
 
-    if (!normalizedKey) {
+    if (!trimmed) {
       return {
         success: false,
         error: 'Please enter a tracking number.'
       };
     }
 
-    var pkg = packageDatabase[normalizedKey];
+    if (!TRACKING_FORMAT.test(trimmed)) {
+      return {
+        success: false,
+        error: 'Tracking number format must be PKG-1234.'
+      };
+    }
+
+    var pkg = packageDatabase[trimmed.toUpperCase()];
 
     if (pkg) {
       return {
@@ -65,6 +84,21 @@
   }
 
   /**
+   * Retrieves delivery status for a given tracking number.
+   * Always resolves (never rejects) after the mock latency.
+   *
+   * @param {string} trackingNumber - The tracking number to lookup.
+   * @returns {Promise<{ success: boolean, data?: { trackingNumber: string, status: string }, error?: string }>}
+   */
+  function getPackageStatus(trackingNumber) {
+    return new Promise(function (resolve) {
+      setTimeout(function () {
+        resolve(lookup(trackingNumber));
+      }, mockLatencyMs);
+    });
+  }
+
+  /**
    * Returns a copy of the available sample tracking keys (useful for quick reference / testing).
    * @returns {string[]}
    */
@@ -74,6 +108,7 @@
 
   return {
     getPackageStatus: getPackageStatus,
-    getSampleTrackingNumbers: getSampleTrackingNumbers
+    getSampleTrackingNumbers: getSampleTrackingNumbers,
+    setMockLatency: setMockLatency
   };
 });
