@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="f4138af0-e218-4487-a806-a0b3d81ba543" name="BhavaniKv@EPINBANW0616 2026-12-12 23:34:57" runUser="AzureAD\BhavaniKv" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-12T23:34:57.3172964+05:30" queuing="2026-12-12T23:34:57.3172969+05:30" start="2026-12-12T23:34:55.4664714+05:30" finish="2026-12-12T23:35:02.6002933+05:30" />
+  <TestSettings name="default" id="f070cc5d-1505-48d5-b627-e63e14a25b62">
+    <Deployment runDeploymentRoot="BhavaniKv_EPINBANW0616_2026-12-12_23_34_57" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="c055f3f2-1853-460f-80cc-d30c3274f4c7" testId="c60ce21e-c739-1a22-dc80-c972687b12bc" testName="Lowercase_And_Padded_Input_Is_Accepted" computerName="EPINBANW0616" duration="00:00:00.5532740" startTime="2026-12-12T23:34:57.9509925+05:30" endTime="2026-12-12T23:34:58.5042670+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c055f3f2-1853-460f-80cc-d30c3274f4c7" />
+    <UnitTestResult executionId="59261d70-dfc7-411e-b8b9-7584a1801893" testId="cd01dab7-18f7-2d9f-65e1-f37e72ec609e" testName="Empty_Input_Shows_Required_Message" computerName="EPINBANW0616" duration="00:00:00.2524750" startTime="2026-12-12T23:34:57.1204567+05:30" endTime="2026-12-12T23:34:57.3729321+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="59261d70-dfc7-411e-b8b9-7584a1801893" />
+    <UnitTestResult executionId="b41640e0-9e99-45a5-b093-1497e4adec51" testId="d8e4adc8-92c6-0b9e-74b0-a01f6b179734" testName="Loading_State_Shows_LookingUp_And_Disables_Controls" computerName="EPINBANW0616" duration="00:00:00.5779240" startTime="2026-12-12T23:34:57.3730406+05:30" endTime="2026-12-12T23:34:57.9509656+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b41640e0-9e99-45a5-b093-1497e4adec51" />
+    <UnitTestResult executionId="87961be7-c6e9-418c-9ca8-055e8b28ddbd" testId="944d578c-5e28-735a-ea63-9e61f233591e" testName="WrongFormat_PKG_12_Shows_Format_Message" computerName="EPINBANW0616" duration="00:00:00.3495640" startTime="2026-12-12T23:35:01.6996733+05:30" endTime="2026-12-12T23:35:02.0492397+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="87961be7-c6e9-418c-9ca8-055e8b28ddbd" />
+    <UnitTestResult executionId="38d7ab5e-b21d-4aac-b01a-33e0e9a5ef33" testId="1794bf32-c8fb-f3cd-2f14-9b7d19f4f3b7" testName="WrongFormat_UNKNOWN_999_Shows_Format_Message" computerName="EPINBANW0616" duration="00:00:00.3652680" startTime="2026-12-12T23:35:02.0493564+05:30" endTime="2026-12-12T23:35:02.4146260+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="38d7ab5e-b21d-4aac-b01a-33e0e9a5ef33" />
+    <UnitTestResult executionId="99cb665b-5fe7-489d-bbb4-a3717d76bd64" testId="428d4dc8-5826-92f2-0396-2d5b526c58d1" testName="PKG_1004_Shows_Delivered" computerName="EPINBANW0616" duration="00:00:00.6660440" startTime="2026-12-12T23:35:00.3606483+05:30" endTime="2026-12-12T23:35:01.0266939+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="99cb665b-5fe7-489d-bbb4-a3717d76bd64" />
+    <UnitTestResult executionId="e8a104b7-b196-426f-b761-8dfecd061478" testId="0d5ed51a-51fd-da64-cb3d-4f9596588ae3" testName="PKG_1001_Shows_OrderReceived" computerName="EPINBANW0616" duration="00:00:00.5564730" startTime="2026-12-12T23:34:58.5043250+05:30" endTime="2026-12-12T23:34:59.0607996+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e8a104b7-b196-426f-b761-8dfecd061478" />
+    <UnitTestResult executionId="41f4a016-6977-4838-8e0e-5fa5ddf3af45" testId="9bf493d5-3c32-ddf0-0741-85ecec67b25d" testName="Unknown_WellFormed_PKG_9999_Shows_NotFound" computerName="EPINBANW0616" duration="00:00:00.6723560" startTime="2026-12-12T23:35:01.0268266+05:30" endTime="2026-12-12T23:35:01.6991835+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="41f4a016-6977-4838-8e0e-5fa5ddf3af45" />
+    <UnitTestResult executionId="5a4069bb-21cf-4106-80b1-35b6e0a99446" testId="08d84897-94f6-a7d3-e88d-db042aa02623" testName="PKG_1003_Shows_OutForDelivery" computerName="EPINBANW0616" duration="00:00:00.7112690" startTime="2026-12-12T23:34:59.6492490+05:30" endTime="2026-12-12T23:35:00.3605187+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5a4069bb-21cf-4106-80b1-35b6e0a99446" />
+    <UnitTestResult executionId="45a77236-732a-4d78-a700-0247db226abc" testId="b1f6710c-01cf-b5b7-85c9-facd2b0cd1ce" testName="Double_Submit_Only_One_Lookup_Runs" computerName="EPINBANW0616" duration="00:00:01.1920560" startTime="2026-12-12T23:34:55.9271605+05:30" endTime="2026-12-12T23:34:57.1191585+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="45a77236-732a-4d78-a700-0247db226abc" />
+    <UnitTestResult executionId="3100c5cf-986c-4fd7-83ac-4d810e42d48f" testId="0c9b7216-3510-623a-e340-ca597cb17557" testName="PKG_1002_Shows_InTransit" computerName="EPINBANW0616" duration="00:00:00.5878130" startTime="2026-12-12T23:34:59.0612972+05:30" endTime="2026-12-12T23:34:59.6491108+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3100c5cf-986c-4fd7-83ac-4d810e42d48f" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Empty_Input_Shows_Required_Message" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="cd01dab7-18f7-2d9f-65e1-f37e72ec609e">
+      <Execution id="59261d70-dfc7-411e-b8b9-7584a1801893" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="Empty_Input_Shows_Required_Message" />
+    </UnitTest>
+    <UnitTest name="Lowercase_And_Padded_Input_Is_Accepted" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="c60ce21e-c739-1a22-dc80-c972687b12bc">
+      <Execution id="c055f3f2-1853-460f-80cc-d30c3274f4c7" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="Lowercase_And_Padded_Input_Is_Accepted" />
+    </UnitTest>
+    <UnitTest name="PKG_1001_Shows_OrderReceived" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="0d5ed51a-51fd-da64-cb3d-4f9596588ae3">
+      <Execution id="e8a104b7-b196-426f-b761-8dfecd061478" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="PKG_1001_Shows_OrderReceived" />
+    </UnitTest>
+    <UnitTest name="Loading_State_Shows_LookingUp_And_Disables_Controls" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="d8e4adc8-92c6-0b9e-74b0-a01f6b179734">
+      <Execution id="b41640e0-9e99-45a5-b093-1497e4adec51" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="Loading_State_Shows_LookingUp_And_Disables_Controls" />
+    </UnitTest>
+    <UnitTest name="PKG_1004_Shows_Delivered" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="428d4dc8-5826-92f2-0396-2d5b526c58d1">
+      <Execution id="99cb665b-5fe7-489d-bbb4-a3717d76bd64" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="PKG_1004_Shows_Delivered" />
+    </UnitTest>
+    <UnitTest name="Double_Submit_Only_One_Lookup_Runs" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="b1f6710c-01cf-b5b7-85c9-facd2b0cd1ce">
+      <Execution id="45a77236-732a-4d78-a700-0247db226abc" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="Double_Submit_Only_One_Lookup_Runs" />
+    </UnitTest>
+    <UnitTest name="PKG_1002_Shows_InTransit" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="0c9b7216-3510-623a-e340-ca597cb17557">
+      <Execution id="3100c5cf-986c-4fd7-83ac-4d810e42d48f" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="PKG_1002_Shows_InTransit" />
+    </UnitTest>
+    <UnitTest name="PKG_1003_Shows_OutForDelivery" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="08d84897-94f6-a7d3-e88d-db042aa02623">
+      <Execution id="5a4069bb-21cf-4106-80b1-35b6e0a99446" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="PKG_1003_Shows_OutForDelivery" />
+    </UnitTest>
+    <UnitTest name="Unknown_WellFormed_PKG_9999_Shows_NotFound" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="9bf493d5-3c32-ddf0-0741-85ecec67b25d">
+      <Execution id="41f4a016-6977-4838-8e0e-5fa5ddf3af45" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="Unknown_WellFormed_PKG_9999_Shows_NotFound" />
+    </UnitTest>
+    <UnitTest name="WrongFormat_PKG_12_Shows_Format_Message" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="944d578c-5e28-735a-ea63-9e61f233591e">
+      <Execution id="87961be7-c6e9-418c-9ca8-055e8b28ddbd" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="WrongFormat_PKG_12_Shows_Format_Message" />
+    </UnitTest>
+    <UnitTest name="WrongFormat_UNKNOWN_999_Shows_Format_Message" storage="c:\users\bhavani_kv\source\capstoneproject\codemie_packagedeliverystatus\tests-ui\bin\debug\net8.0\packagedeliverystatus.uitests.dll" id="1794bf32-c8fb-f3cd-2f14-9b7d19f4f3b7">
+      <Execution id="38d7ab5e-b21d-4aac-b01a-33e0e9a5ef33" />
+      <TestMethod codeBase="C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="PackageDeliveryStatus.UiTests.PackageDeliveryStatusTests" name="WrongFormat_UNKNOWN_999_Shows_Format_Message" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c60ce21e-c739-1a22-dc80-c972687b12bc" executionId="c055f3f2-1853-460f-80cc-d30c3274f4c7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cd01dab7-18f7-2d9f-65e1-f37e72ec609e" executionId="59261d70-dfc7-411e-b8b9-7584a1801893" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d8e4adc8-92c6-0b9e-74b0-a01f6b179734" executionId="b41640e0-9e99-45a5-b093-1497e4adec51" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="944d578c-5e28-735a-ea63-9e61f233591e" executionId="87961be7-c6e9-418c-9ca8-055e8b28ddbd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1794bf32-c8fb-f3cd-2f14-9b7d19f4f3b7" executionId="38d7ab5e-b21d-4aac-b01a-33e0e9a5ef33" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="428d4dc8-5826-92f2-0396-2d5b526c58d1" executionId="99cb665b-5fe7-489d-bbb4-a3717d76bd64" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0d5ed51a-51fd-da64-cb3d-4f9596588ae3" executionId="e8a104b7-b196-426f-b761-8dfecd061478" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9bf493d5-3c32-ddf0-0741-85ecec67b25d" executionId="41f4a016-6977-4838-8e0e-5fa5ddf3af45" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="08d84897-94f6-a7d3-e88d-db042aa02623" executionId="5a4069bb-21cf-4106-80b1-35b6e0a99446" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b1f6710c-01cf-b5b7-85c9-facd2b0cd1ce" executionId="45a77236-732a-4d78-a700-0247db226abc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0c9b7216-3510-623a-e340-ca597cb17557" executionId="3100c5cf-986c-4fd7-83ac-4d810e42d48f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="11" executed="11" passed="11" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.6.0.0: Test execution started&#xD;
+Running all tests in C:\Users\bhavani_kv\source\CapstoneProject\Codemie_PackageDeliveryStatus\tests-ui\bin\Debug\net8.0\PackageDeliveryStatus.UiTests.dll&#xD;
+   NUnit3TestExecutor discovered 11 of 11 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+NUnit Adapter 4.6.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
