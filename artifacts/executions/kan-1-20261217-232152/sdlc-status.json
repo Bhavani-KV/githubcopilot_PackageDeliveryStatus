@@ -53,11 +53,11 @@
       "notes": "2026-12-18T11:29+05:30 — APPROVED: User explicitly approved the revised verification report with documented limitations; approval recorded.\n2026-12-18T11:27+05:30 — UPDATED: Added the user's PKG-1002 smoke-test report as user-reported, unverified evidence. Remaining limitations include unspecified smoke-test details, unverified broader UI/AC behavior, cross-browser, accessibility, performance, lint/build, coverage, and documentation lifecycle inconsistencies.\n2026-12-18T10:52+05:30 — APPROVED: User previously approved Verification with documented limitations. The report records 10/10 unit tests and both syntax checks passing."
     },
     "pr": {
-      "state": "in_progress",
+      "state": "completed",
       "approval": "approved",
       "artifact": "pr-description.md",
-      "evidence": "User approved the revised verification-report.md and pr-description.md, and authorized committing intended changes, pushing, and creating the PR on 2026-12-18T11:29:46+05:30.",
-      "notes": "2026-12-18T11:29+05:30 — DESCRIPTION APPROVED AND PR AUTHORIZED: User approved both revised artifacts and authorized commit/push/PR creation while directing unrelated files be excluded. PR stage remains in_progress until creation is confirmed."
+      "evidence": "User approved the revised verification-report.md and pr-description.md, and authorized committing intended changes, pushing, and PR operations on 2026-12-18T11:29:46+05:30. Confirmed existing open PR #2 at https://github.com/Bhavani-KV/githubcopilot_PackageDeliveryStatus/pull/2 targets main from feature/kan-1-improvements at commit 5b6b5fcf03cb3b03bdb24c056a0527b8cab39dac.",
+      "notes": "2026-12-18T11:32+05:30 — COMPLETED: Confirmed the existing open PR #2 for this branch and pushed commit 5b6b5fcf03cb3b03bdb24c056a0527b8cab39dac. Did not create a duplicate PR. The PR stage is completed."
     }
   }
 }
