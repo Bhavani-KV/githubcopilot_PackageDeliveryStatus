@@ -2,8 +2,8 @@ const { test, describe } = require('node:test');
 const assert = require('node:assert/strict');
 const TrackerService = require('../src/trackerService.js');
 
-describe('TrackerService Unit Tests', () => {
-  describe('Successful Lookups (AC-01 & AC-02)', () => {
+describe('TrackerService unit tests', () => {
+  describe('Successful lookups (AC-2, AC-7)', () => {
     test('should return Order Received for PKG-1001', () => {
       const result = TrackerService.getPackageStatus('PKG-1001');
       assert.equal(result.success, true);
@@ -40,25 +40,25 @@ describe('TrackerService Unit Tests', () => {
       });
     });
 
-    test('should handle lowercase input and whitespace trimming (DR-04)', () => {
-      const result = TrackerService.getPackageStatus('  pkg-1001  ');
+    test('normalizes lowercase input and surrounding whitespace (FR-6, AC-3)', () => {
+      const result = TrackerService.getPackageStatus('  pkg-1003  ');
       assert.equal(result.success, true);
       assert.deepEqual(result.data, {
-        trackingNumber: 'PKG-1001',
-        status: 'Order Received'
+        trackingNumber: 'PKG-1003',
+        status: 'Out for Delivery'
       });
     });
   });
 
-  describe('Error Handling (AC-03 & AC-04)', () => {
-    test('should return error for unknown tracking number (AC-03)', () => {
-      const result = TrackerService.getPackageStatus('UNKNOWN-999');
+  describe('Error handling (AC-4, AC-5)', () => {
+    test('returns an error for an unknown tracking number (AC-5)', () => {
+      const result = TrackerService.getPackageStatus('PKG-9999');
       assert.equal(result.success, false);
       assert.equal(result.error, 'Package not found. Please check the tracking number.');
       assert.equal(result.data, undefined);
     });
 
-    test('should return validation error for empty string (AC-04)', () => {
+    test('returns a validation error for an empty string (AC-4)', () => {
       const result = TrackerService.getPackageStatus('');
       assert.equal(result.success, false);
       assert.equal(result.error, 'Please enter a tracking number.');
