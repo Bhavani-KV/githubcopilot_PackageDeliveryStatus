@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   var form = document.getElementById('tracking-form');
   var trackingInput = document.getElementById('tracking-input');
+  var sampleNumbers = document.getElementById('sample-numbers');
   var errorContainer = document.getElementById('error-container');
   var errorMessage = document.getElementById('error-message');
   var resultContainer = document.getElementById('result-container');
@@ -71,6 +72,24 @@ document.addEventListener('DOMContentLoaded', function () {
     resultContainer.classList.remove('hidden');
   }
 
+  function renderSampleTrackingNumbers() {
+    var service = window.TrackerService;
+    if (!service || typeof service.getSampleTrackingNumbers !== 'function') {
+      sampleNumbers.textContent = 'Sample tracking numbers unavailable.';
+      return;
+    }
+
+    service.getSampleTrackingNumbers().forEach(function (trackingNumber, index) {
+      if (index > 0) {
+        sampleNumbers.appendChild(document.createTextNode(', '));
+      }
+
+      var code = document.createElement('code');
+      code.textContent = trackingNumber;
+      sampleNumbers.appendChild(code);
+    });
+  }
+
   /**
    * Form submission handler.
    * @param {Event} event
@@ -78,30 +97,25 @@ document.addEventListener('DOMContentLoaded', function () {
   function handleFormSubmit(event) {
     event.preventDefault();
 
-    var rawValue = trackingInput.value;
-    var trimmed = rawValue ? rawValue.trim() : '';
-
-    if (!trimmed) {
-      showError('Please enter a tracking number.');
-      trackingInput.focus();
-      return;
-    }
-
     if (typeof window.TrackerService === 'undefined' || typeof window.TrackerService.getPackageStatus !== 'function') {
       showError('Tracking service unavailable. Please reload the page.');
       return;
     }
 
-    var result = window.TrackerService.getPackageStatus(trimmed);
+    var result = window.TrackerService.getPackageStatus(trackingInput.value);
 
-    if (result.success && result.data) {
+    if (result && result.success === true && result.data) {
       showResult(result.data);
+    } else if (result && result.success === false && typeof result.error === 'string') {
+      showError(result.error);
     } else {
-      showError(result.error || 'Package not found. Please check the tracking number.');
+      throw new Error('Tracking service returned an invalid lookup result.');
     }
   }
 
   if (form) {
     form.addEventListener('submit', handleFormSubmit);
   }
+
+  renderSampleTrackingNumbers();
 });
